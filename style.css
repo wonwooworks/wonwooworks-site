@@ -1045,6 +1045,28 @@ section[id] {
     filter: drop-shadow(0 16px 32px rgba(80, 60, 30, .14));
 }
 
+.case__shots--wide {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    width: 100%;
+    max-width: 400px;
+}
+
+.case__shots--wide .case__shot {
+    grid-row: 1;
+    width: 100%;
+}
+
+.case__shots--wide .case__shot:first-child {
+    grid-column: 1 / 10;
+}
+
+.case__shots--wide .case__shot:last-child {
+    position: relative;
+    grid-column: 4 / 13;
+    margin-top: 26%;
+}
+
 
 .case__content {
     flex: 1 1 420px;
